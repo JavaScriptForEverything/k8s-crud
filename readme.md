@@ -1,7 +1,7 @@
 
 ## Project Structure
 
-   ~/Desktop/k3s-lab/projects/k8s-crud  tree -L 3 -I '.git|node_modules|.next' .                                                                                      ✔  51s 
+```
 .
 ├── backend
 │   ├── Dockerfile
@@ -34,22 +34,25 @@
 │
 ├── docker-compose.yaml
 └── docker-compose.override.yaml
+```
 
 
 ### Run Project
 ```
 $ docker compose up -d
 $ docker ps
-```
 
 Backend : http://localhost:5000
 Frontend : http://localhost:5173
+```
  
  
 #### frontend/.env
 	
-	# INTERNAL_BACKEND_URL="http://localhost:5000"
-	INTERNAL_BACKEND_URL="http://k8s-crud-backend:5000"
+```
+# INTERNAL_BACKEND_URL="http://localhost:5000"
+INTERNAL_BACKEND_URL="http://k8s-crud-backend:5000"
+```
 
 
 
