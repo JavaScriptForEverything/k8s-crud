@@ -1,0 +1,11 @@
+demo
+
+node_modules
+dist
+_bruno/
+
+.env.backup
+
+# Correct: ignores ONLY top-level root folders
+
+*.tsbuildinfo
